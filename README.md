@@ -23,6 +23,8 @@ This project performs Active Network Reconnaissance by scanning a target IP addr
 
 🔹 Color-coded UI – Clean dark theme with modern styled buttons.
 
+
+
 ⚙️ Tech Stack
 
 Python 3
@@ -32,6 +34,8 @@ Tkinter (GUI)
 Socket (Network connections)
 
 Threading (Parallel scan execution)
+
+
 
 🧩 How It Works
 
@@ -47,6 +51,8 @@ Open ports and their related services are displayed in the results window.
 
 Click Stop Scan to halt the process anytime.
 
+
+
 💡 Real-world Use Cases
 
 Internal network analysis and auditing
@@ -59,6 +65,8 @@ Detecting and managing open ports on servers
 
 Lab tool for learning about TCP/IP and network services
 
+
+
 🤖 AI Relation
 
 While the tool currently performs automated scanning, it forms the foundation for AI-based cybersecurity systems.
@@ -70,11 +78,15 @@ Risk scoring
 
 Anomaly detection based on past scan data
 
+
+
 ⚠️ Ethical & Legal Disclaimer
 
 This tool is intended strictly for educational and authorized security testing.
 Unauthorized scanning of public networks or systems you don’t own is illegal and unethical.
 Always obtain proper permission before scanning any network.
+
+
 
 🧰 How to Run
 # Clone the repository
@@ -85,6 +97,8 @@ cd Active-Reconnaissance-Scanner
 
 # Run the project
 python ai_project.py
+
+
 
 🧑‍💻 Future Enhancements
 
