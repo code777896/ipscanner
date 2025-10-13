@@ -1,4 +1,4 @@
-🕵️‍♂️ Active Reconnaissance Scanner
+# 🕵️‍♂️ Active Reconnaissance Scanner
 
 An advanced GUI-based port scanning tool built using Python and Tkinter.
 This project performs Active Network Reconnaissance by scanning a target IP address or domain for open ports and identifying the possible services running on them.
@@ -7,7 +7,7 @@ This project performs Active Network Reconnaissance by scanning a target IP addr
 
 ![image alt](https://github.com/code777896/ipscanner/blob/34cea76f926d837fe65e26bd437d1bd051ed9652/2.png)
 
-🚀 Features
+# 🚀 Features
 
 🔹 Modern GUI Interface – Built with Tkinter for a clean, user-friendly design.
 
@@ -25,70 +25,70 @@ This project performs Active Network Reconnaissance by scanning a target IP addr
 
 
 
-⚙️ Tech Stack
+# ⚙️ Tech Stack
 
-Python 3
+- Python 3
 
-Tkinter (GUI)
+- Tkinter (GUI)
 
-Socket (Network connections)
+- Socket (Network connections)
 
-Threading (Parallel scan execution)
-
-
-
-🧩 How It Works
-
-Enter a target IP or domain name.
-
-Select the port range (default: 1–1024).
-
-Click Start Scan to begin scanning.
-
-The tool attempts to connect to each port in the given range.
-
-Open ports and their related services are displayed in the results window.
-
-Click Stop Scan to halt the process anytime.
+- Threading (Parallel scan execution)
 
 
 
-💡 Real-world Use Cases
+# 🧩 How It Works
 
-Internal network analysis and auditing
+- Enter a target IP or domain name.
 
-Educational demonstrations for cybersecurity students
+- Select the port range (default: 1–1024).
 
-Authorized penetration testing (with permission)
+- Click Start Scan to begin scanning.
 
-Detecting and managing open ports on servers
+- The tool attempts to connect to each port in the given range.
 
-Lab tool for learning about TCP/IP and network services
+- Open ports and their related services are displayed in the results window.
 
-
-
-🤖 AI Relation
-
-While the tool currently performs automated scanning, it forms the foundation for AI-based cybersecurity systems.
-Future versions can integrate machine learning for:
-
-Vulnerability prediction
-
-Risk scoring
-
-Anomaly detection based on past scan data
+- Click Stop Scan to halt the process anytime.
 
 
 
-⚠️ Ethical & Legal Disclaimer
+# 💡 Real-world Use Cases
 
-This tool is intended strictly for educational and authorized security testing.
-Unauthorized scanning of public networks or systems you don’t own is illegal and unethical.
-Always obtain proper permission before scanning any network.
+- Internal network analysis and auditing
+
+- Educational demonstrations for cybersecurity students
+
+- Authorized penetration testing (with permission)
+
+- Detecting and managing open ports on servers
+
+- Lab tool for learning about TCP/IP and network services
 
 
 
-🧰 How to Run
+# 🤖 AI Relation
+
+- While the tool currently performs automated scanning, it forms the foundation for AI-based cybersecurity systems.
+- Future versions can integrate machine learning for:
+
+  Vulnerability prediction
+
+  Risk scoring
+
+  Anomaly detection based on past scan data
+
+
+
+# ⚠️ Ethical & Legal Disclaimer
+
+- This tool is intended strictly for educational and authorized security testing.
+- Unauthorized scanning of public networks or systems you don’t own is illegal and unethical.
+- Always obtain proper permission before scanning any network.
+
+
+
+# 🧰 How to Run
 # Clone the repository
 git clone https://github.com/yourusername/Active-Reconnaissance-Scanner.git
 
@@ -100,14 +100,14 @@ python ai_project.py
 
 
 
-🧑‍💻 Future Enhancements
+# 🧑‍💻 Future Enhancements
 
-Multi-threaded / asynchronous scanning
+- Multi-threaded / asynchronous scanning
 
-UDP port detection
+- UDP port detection
 
-AI-based vulnerability prediction
+- AI-based vulnerability prediction
 
-Export scan reports to PDF or CSV
+- Export scan reports to PDF or CSV
 
-Integration with Nmap API
+- Integration with Nmap API
